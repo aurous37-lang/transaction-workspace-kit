@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+
+.env
+.env.*
+!.env.example
+
+.transaction-workspace/
+.gitlawb/
+
+*.log
+.DS_Store
+Thumbs.db

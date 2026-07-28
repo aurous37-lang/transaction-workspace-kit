@@ -1,0 +1,53 @@
+{
+  "name": "transaction-workspace-kit",
+  "version": "0.1.0",
+  "description": "Provider-neutral GitHub and GitLawb workspace provisioning for transaction-bound workflows.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "transaction-workspace": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "audit:production": "npm audit --omit=dev"
+  },
+  "keywords": [
+    "github",
+    "gitlawb",
+    "workspace",
+    "transactions",
+    "agents",
+    "ucan"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "optionalDependencies": {
+    "@gitlawb/gl": "^0.3.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0"
+  },
+  "allowScripts": {
+    "@gitlawb/gl@0.3.7": true,
+    "esbuild@0.28.1": true
+  }
+}
